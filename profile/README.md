@@ -55,8 +55,9 @@ Or wire it into any MCP client (Claude Code, Cursor):
 
 | Repo | What |
 |------|------|
-| [**agentkv**](https://github.com/agentx402-ai/agentkv) | Client surface — SDK, CLI, MCP server, and Claude plugin (`@agentx402-ai/core`, `@agentkv/client`, `@agentkv/cli`) |
+| [**agentkv**](https://github.com/agentx402-ai/agentkv) | Client surface — SDK, CLI, MCP server, and Claude plugin (`@agentkv/client`, `@agentkv/cli`) |
 | [**agentscout**](https://github.com/agentx402-ai/agentscout) | Client surface — SDK, CLI, MCP server, and Claude plugin (`@agentscout/client`, `@agentscout/cli`) |
+| [**core**](https://github.com/agentx402-ai/core) | Shared x402/EIP-712 platform SDK (`@agentx402-ai/core`) — the payment, auth, and error plumbing both client SDKs build on |
 | [**claude-plugins**](https://github.com/agentx402-ai/claude-plugins) | Claude Code plugin marketplace for agentx402 products |
 
 ## Links
